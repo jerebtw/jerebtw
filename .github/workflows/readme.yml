@@ -13,7 +13,7 @@ jobs:
       - uses: oven-sh/setup-bun@v2
       - name: Generate metrics
         env:
-          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
         run: bun run scripts/update-metrics.ts
       - name: Commit metrics
         run: |
