@@ -1,1 +1,1 @@
-![Metrics](https://github.com/jerebtw/jerebtw/blob/main/github-metrics.svg)
+![Metrics](https://raw.githubusercontent.com/jerebtw/jerebtw/main/github-metrics.svg)
