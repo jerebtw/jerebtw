@@ -5,6 +5,10 @@ type Repository = {
   name: string;
   full_name: string;
   owner: { login: string };
+  description: string | null;
+  private: boolean;
+  archived: boolean;
+  pushed_at: string;
   fork: boolean;
   stargazers_count: number;
   forks_count: number;
@@ -252,6 +256,22 @@ async function getLifetimeActivity(createdAt: string): Promise<ActivityStats> {
   return totals;
 }
 
+/** Only public repositories, because their names are published in the image. */
+function getFeatured(repositories: Repository[]) {
+  return repositories
+    .filter((repo) => !repo.private && !repo.fork && !repo.archived && repo.name !== username)
+    .sort((left, right) =>
+      right.stargazers_count - left.stargazers_count || right.pushed_at.localeCompare(left.pushed_at))
+    .slice(0, 4)
+    .map((repo) => ({
+      name: repo.name,
+      description: repo.description,
+      language: repo.language,
+      stars: repo.stargazers_count,
+      forks: repo.forks_count,
+    }));
+}
+
 async function getReleaseCount(repositories: Repository[]) {
   const counts = await Promise.all(
     repositories.map((repository) =>
@@ -302,6 +322,7 @@ async function main() {
       following: profile.following,
       ...community,
     },
+    featured: getFeatured(repositories),
     updatedAt: new Date(),
   });
   await Bun.write("github-metrics.svg", svg);
