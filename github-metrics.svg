@@ -85,7 +85,7 @@
 <circle class="ring" cx="32" cy="32" r="30.5" fill="none" stroke="url(#ring)" stroke-width="2"/>
 <text x="76" y="30" class="name">Jeremia</text>
 <text x="76" y="49" class="label muted">@jerebtw · 7 years on GitHub</text>
-<text x="444" y="32" class="hero end">3,306</text>
+<text x="444" y="32" class="hero end">3,650</text>
 <text x="444" y="49" class="label muted end">contributions in 12 months</text>
 </g></g>
 <g transform="translate(16 92)"><g class="section" style="--start:110ms">
@@ -93,7 +93,7 @@
 <g transform="translate(16 16)">
 <text x="0" y="11" class="heading">Activity</text>
 <text x="416" y="11" class="small muted end">All time</text>
-<text x="0" y="45" class="value">4.5K</text>
+<text x="0" y="45" class="value">4.8K</text>
 <path class="icon" transform="translate(0 54) scale(0.75)" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/>
 <text x="17" y="64" class="label muted">Commits</text>
 <text x="104" y="45" class="value">131</text>
@@ -127,7 +127,7 @@
 <text x="0" y="51.78" class="small muted">Mon</text>
 <text x="0" y="66.56" class="small muted">Wed</text>
 <text x="0" y="81.34" class="small muted">Fri</text>
-<g class="week" style="--delay:0ms"><rect x="26" y="52.78" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2025-12-23: 0 contributions</title></rect><rect x="26" y="60.17" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2025-12-24: 0 contributions</title></rect><rect x="26" y="67.55" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2025-12-25: 0 contributions</title></rect><rect x="26" y="74.94" width="5.79" height="5.79" rx="1.5" fill="var(--level-1)"><title>2025-12-26: 1 contribution</title></rect><rect x="26" y="82.33" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2025-12-27: 0 contributions</title></rect></g>
+<g class="week" style="--delay:0ms"><rect x="26" y="60.17" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2025-12-24: 0 contributions</title></rect><rect x="26" y="67.55" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2025-12-25: 0 contributions</title></rect><rect x="26" y="74.94" width="5.79" height="5.79" rx="1.5" fill="var(--level-1)"><title>2025-12-26: 1 contribution</title></rect><rect x="26" y="82.33" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2025-12-27: 0 contributions</title></rect></g>
 <g class="week" style="--delay:14ms"><rect x="33.39" y="38" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2025-12-28: 0 contributions</title></rect><rect x="33.39" y="45.39" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2025-12-29: 0 contributions</title></rect><rect x="33.39" y="52.78" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2025-12-30: 0 contributions</title></rect><rect x="33.39" y="60.17" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2025-12-31: 0 contributions</title></rect><rect x="33.39" y="67.55" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-01: 0 contributions</title></rect><rect x="33.39" y="74.94" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-02: 0 contributions</title></rect><rect x="33.39" y="82.33" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-03: 0 contributions</title></rect></g>
 <g class="week" style="--delay:28ms"><rect x="40.78" y="38" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-04: 0 contributions</title></rect><rect x="40.78" y="45.39" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-05: 0 contributions</title></rect><rect x="40.78" y="52.78" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-06: 0 contributions</title></rect><rect x="40.78" y="60.17" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-07: 0 contributions</title></rect><rect x="40.78" y="67.55" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-08: 0 contributions</title></rect><rect x="40.78" y="74.94" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-09: 0 contributions</title></rect><rect x="40.78" y="82.33" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-10: 0 contributions</title></rect></g>
 <g class="week" style="--delay:42ms"><rect x="48.17" y="38" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-11: 0 contributions</title></rect><rect x="48.17" y="45.39" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-12: 0 contributions</title></rect><rect x="48.17" y="52.78" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-13: 0 contributions</title></rect><rect x="48.17" y="60.17" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-14: 0 contributions</title></rect><rect x="48.17" y="67.55" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-15: 0 contributions</title></rect><rect x="48.17" y="74.94" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-16: 0 contributions</title></rect><rect x="48.17" y="82.33" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-01-17: 0 contributions</title></rect></g>
@@ -179,9 +179,9 @@
 <g class="week" style="--delay:686ms"><rect class="glow" style="--delay:1800ms" x="388.05" y="38" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-11-29: 71 contributions</title></rect><rect x="388.05" y="45.39" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-11-30: 7 contributions</title></rect><rect x="388.05" y="52.78" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-12-01: 10 contributions</title></rect><rect x="388.05" y="60.17" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-12-02: 0 contributions</title></rect><rect x="388.05" y="67.55" width="5.79" height="5.79" rx="1.5" fill="var(--level-2)"><title>2026-12-03: 4 contributions</title></rect><rect class="glow" style="--delay:2800ms" x="388.05" y="74.94" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-04: 64 contributions</title></rect><rect class="glow" style="--delay:4000ms" x="388.05" y="82.33" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-05: 50 contributions</title></rect></g>
 <g class="week" style="--delay:700ms"><rect class="glow" style="--delay:1700ms" x="395.43" y="38" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-06: 87 contributions</title></rect><rect x="395.43" y="45.39" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-12-07: 23 contributions</title></rect><rect class="glow" style="--delay:4100ms" x="395.43" y="52.78" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-08: 31 contributions</title></rect><rect x="395.43" y="60.17" width="5.79" height="5.79" rx="1.5" fill="var(--level-2)"><title>2026-12-09: 2 contributions</title></rect><rect x="395.43" y="67.55" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-12-10: 22 contributions</title></rect><rect x="395.43" y="74.94" width="5.79" height="5.79" rx="1.5" fill="var(--level-2)"><title>2026-12-11: 5 contributions</title></rect><rect x="395.43" y="82.33" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-12-12: 22 contributions</title></rect></g>
 <g class="week" style="--delay:714ms"><rect class="glow" style="--delay:2600ms" x="402.82" y="38" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-13: 48 contributions</title></rect><rect class="glow" style="--delay:3800ms" x="402.82" y="45.39" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-14: 37 contributions</title></rect><rect x="402.82" y="52.78" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-12-15: 7 contributions</title></rect><rect x="402.82" y="60.17" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-12-16: 0 contributions</title></rect><rect x="402.82" y="67.55" width="5.79" height="5.79" rx="1.5" fill="var(--level-2)"><title>2026-12-17: 3 contributions</title></rect><rect class="glow" style="--delay:4600ms" x="402.82" y="74.94" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-18: 313 contributions</title></rect><rect x="402.82" y="82.33" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-12-19: 28 contributions</title></rect></g>
-<g class="week" style="--delay:728ms"><rect class="glow" style="--delay:3500ms" x="410.21" y="38" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-20: 159 contributions</title></rect><rect x="410.21" y="45.39" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-12-21: 19 contributions</title></rect><rect class="glow" style="--delay:1900ms" x="410.21" y="52.78" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-22: 128 contributions</title></rect><rect class="glow" style="--delay:3100ms" x="410.21" y="60.17" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-23: 150 contributions</title></rect></g>
+<g class="week" style="--delay:728ms"><rect class="glow" style="--delay:3500ms" x="410.21" y="38" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-20: 159 contributions</title></rect><rect x="410.21" y="45.39" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-12-21: 19 contributions</title></rect><rect class="glow" style="--delay:1900ms" x="410.21" y="52.78" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-22: 183 contributions</title></rect><rect class="glow" style="--delay:3100ms" x="410.21" y="60.17" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-23: 380 contributions</title></rect><rect class="glow" style="--delay:4300ms" x="410.21" y="67.55" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-24: 59 contributions</title></rect></g>
 <g class="flame"><path class="icon" transform="translate(0 96.72) scale(0.75)" d="M9.533.753V.752c.217 2.385 1.463 3.626 2.653 4.81C13.37 6.74 14.498 7.863 14.498 10c0 3.5-3 6-6.5 6S1.5 13.512 1.5 10c0-1.298.536-2.56 1.425-3.286.376-.308.862 0 1.035.454C4.46 8.487 5.581 8.419 6 8c.282-.282.341-.811-.003-1.5C4.34 3.187 7.035.75 8.77.146c.39-.137.726.194.763.607ZM7.998 14.5c2.832 0 5-1.98 5-4.5 0-1.463-.68-2.19-1.879-3.383l-.036-.037c-1.013-1.008-2.3-2.29-2.834-4.434-.322.256-.63.579-.864.953-.432.696-.621 1.58-.046 2.73.473.947.67 2.284-.278 3.232-.61.61-1.545.84-2.403.633a2.79 2.79 0 0 1-1.436-.874A3.198 3.198 0 0 0 3 10c0 2.53 2.164 4.5 4.998 4.5Z"/></g>
-<text x="17" y="106.72" class="label muted">Current streak <tspan class="strong" fill="var(--text)">7 days</tspan></text>
+<text x="17" y="106.72" class="label muted">Current streak <tspan class="strong" fill="var(--text)">8 days</tspan></text>
 <path class="icon" transform="translate(150 96.72) scale(0.75)" d="M3.217 6.962A3.75 3.75 0 0 1 0 3.25v-.5C0 1.784.784 1 1.75 1h1.356c.228-.585.796-1 1.462-1h6.864c.647 0 1.227.397 1.462 1h1.356c.966 0 1.75.784 1.75 1.75v.5a3.75 3.75 0 0 1-3.217 3.712 5.014 5.014 0 0 1-2.771 3.117l.144 1.446c.005.05.03.12.114.204.086.087.217.17.373.227.283.103.618.274.89.568.285.31.467.723.467 1.226v.75h1.25a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5H4v-.75c0-.503.182-.916.468-1.226.27-.294.606-.465.889-.568.139-.048.266-.126.373-.227.084-.085.109-.153.114-.204l.144-1.446a5.015 5.015 0 0 1-2.77-3.117ZM4.5 1.568V5.5a3.5 3.5 0 1 0 7 0V1.568a.068.068 0 0 0-.068-.068H4.568a.068.068 0 0 0-.068.068Zm2.957 8.902-.12 1.204c-.093.925-.858 1.47-1.467 1.691a.766.766 0 0 0-.3.176c-.037.04-.07.093-.07.21v.75h5v-.75c0-.117-.033-.17-.07-.21a.766.766 0 0 0-.3-.176c-.609-.221-1.374-.766-1.466-1.69l-.12-1.204a5.064 5.064 0 0 1-1.087 0ZM13 2.5v2.872a2.25 2.25 0 0 0 1.5-2.122v-.5a.25.25 0 0 0-.25-.25H13Zm-10 0H1.75a.25.25 0 0 0-.25.25v.5c0 .98.626 1.813 1.5 2.122Z"/>
 <text x="167" y="106.72" class="label muted">Best streak <tspan class="strong" fill="var(--text)">22 days</tspan></text>
 <text x="334" y="106.72" class="small muted end">Less</text>
@@ -193,14 +193,13 @@
 <rect class="card" width="448" height="145" rx="10"/>
 <g transform="translate(16 16)">
 <text x="0" y="11" class="heading">Weekly trend</text>
-<text x="416" y="11" class="small muted end">63 contributions per week on average</text>
+<text x="416" y="11" class="small muted end">70 contributions per week on average</text>
 <path d="M0 96.5H416" stroke="var(--border)"/>
-<path class="area" d="M0 95.93L8.06 96L16.12 96L24.18 96L32.24 95.72L40.29 95.37L48.35 95.65L56.41 94.74L64.47 96L72.53 96L80.59 96L88.65 95.72L96.71 96L104.76 96L112.82 96L120.88 94.88L128.94 96L137 96L145.06 95.65L153.12 95.09L161.18 95.23L169.24 93.62L177.29 95.93L185.35 96L193.41 95.93L201.47 96L209.53 96L217.59 95.93L225.65 96L233.71 95.23L241.76 95.51L249.82 96L257.88 95.72L265.94 95.51L274 95.86L282.06 96L290.12 95.37L298.18 95.58L306.24 95.58L314.29 95.44L322.35 91.38L330.41 92.71L338.47 90.33L346.53 88.16L354.59 88.86L362.65 72.55L370.71 62.61L378.76 60.23L386.82 82.7L394.88 77.73L402.94 86.13L411 40V96H0Z" fill="url(#area-fill)"/>
-<path class="line" pathLength="1" d="M0 95.93L8.06 96L16.12 96L24.18 96L32.24 95.72L40.29 95.37L48.35 95.65L56.41 94.74L64.47 96L72.53 96L80.59 96L88.65 95.72L96.71 96L104.76 96L112.82 96L120.88 94.88L128.94 96L137 96L145.06 95.65L153.12 95.09L161.18 95.23L169.24 93.62L177.29 95.93L185.35 96L193.41 95.93L201.47 96L209.53 96L217.59 95.93L225.65 96L233.71 95.23L241.76 95.51L249.82 96L257.88 95.72L265.94 95.51L274 95.86L282.06 96L290.12 95.37L298.18 95.58L306.24 95.58L314.29 95.44L322.35 91.38L330.41 92.71L338.47 90.33L346.53 88.16L354.59 88.86L362.65 72.55L370.71 62.61L378.76 60.23L386.82 82.7L394.88 77.73L402.94 86.13L411 40" fill="none" stroke="var(--bar)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="area" d="M0 95.95L8.06 96L16.12 96L24.18 95.85L32.24 95.95L40.29 95.36L48.35 95.07L56.41 96L64.47 96L72.53 96L80.59 96L88.65 95.8L96.71 96L104.76 96L112.82 96L120.88 95.21L128.94 96L137 95.95L145.06 95.51L153.12 95.61L161.18 95.36L169.24 94.48L177.29 95.95L185.35 96L193.41 95.95L201.47 96L209.53 96L217.59 95.95L225.65 96L233.71 95.46L241.76 95.66L249.82 96L257.88 95.8L265.94 95.66L274 95.9L282.06 96L290.12 95.56L298.18 95.71L306.24 95.31L314.29 96L322.35 91.44L330.41 94.97L338.47 92.07L346.53 90.31L354.59 90.75L362.65 78.48L370.71 71.17L378.76 72.54L386.82 87.8L394.88 82.31L402.94 90.01L411 40V96H0Z" fill="url(#area-fill)"/>
+<path class="line" pathLength="1" d="M0 95.95L8.06 96L16.12 96L24.18 95.85L32.24 95.95L40.29 95.36L48.35 95.07L56.41 96L64.47 96L72.53 96L80.59 96L88.65 95.8L96.71 96L104.76 96L112.82 96L120.88 95.21L128.94 96L137 95.95L145.06 95.51L153.12 95.61L161.18 95.36L169.24 94.48L177.29 95.95L185.35 96L193.41 95.95L201.47 96L209.53 96L217.59 95.95L225.65 96L233.71 95.46L241.76 95.66L249.82 96L257.88 95.8L265.94 95.66L274 95.9L282.06 96L290.12 95.56L298.18 95.71L306.24 95.31L314.29 96L322.35 91.44L330.41 94.97L338.47 92.07L346.53 90.31L354.59 90.75L362.65 78.48L370.71 71.17L378.76 72.54L386.82 87.8L394.88 82.31L402.94 90.01L411 40" fill="none" stroke="var(--bar)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle class="halo" cx="411" cy="40" r="4" fill="var(--bar)"/>
 <circle cx="411" cy="40" r="4" fill="var(--bar)" stroke="var(--card)" stroke-width="2"/>
-<text x="411" y="33" class="strong end">Peak 800</text>
-<text x="8.06" y="111" class="small muted">Jan</text>
+<text x="411" y="33" class="strong end">Peak 1,141</text>
 <text x="40.29" y="111" class="small muted">Feb</text>
 <text x="72.53" y="111" class="small muted">Mar</text>
 <text x="104.76" y="111" class="small muted">Apr</text>
@@ -209,7 +208,7 @@
 <text x="209.53" y="111" class="small muted">Jul</text>
 <text x="249.82" y="111" class="small muted">Aug</text>
 <text x="282.06" y="111" class="small muted">Sep</text>
-<text x="322.35" y="111" class="small muted">Oct</text>
+<text x="314.29" y="111" class="small muted">Oct</text>
 <text x="354.59" y="111" class="small muted">Nov</text>
 <text x="386.82" y="111" class="small muted">Dec</text>
 </g>
@@ -218,64 +217,64 @@
 <rect class="card" width="448" height="160" rx="10"/>
 <g transform="translate(16 16)">
 <text x="0" y="11" class="heading">Last 14 days</text>
-<text x="416" y="11" class="small muted end">941 contributions on 13 active days</text>
+<text x="416" y="11" class="small muted end">1,263 contributions on 13 active days</text>
 <path d="M0 100.5H416" stroke="var(--border)"/>
-<path class="bar" style="--delay:0ms" d="M5.86 100v-0.5q0 -4 4 -4h10q4 0 4 4v0.5z"/>
-<text x="14.86" y="90.5" class="small middle">22</text>
-<text x="14.86" y="114" class="small muted middle">Thu</text>
-<text x="14.86" y="126" class="small muted middle">10</text>
-<path class="bar" style="--delay:40ms" d="M35.57 100v0q0 -2 2 -2h14q2 0 2 2v0z"/>
-<text x="44.57" y="93" class="small middle">5</text>
-<text x="44.57" y="114" class="small muted middle">Fri</text>
-<text x="44.57" y="126" class="small muted middle">11</text>
-<path class="bar" style="--delay:80ms" d="M65.29 100v-0.5q0 -4 4 -4h10q4 0 4 4v0.5z"/>
-<text x="74.29" y="90.5" class="small middle">22</text>
-<text x="74.29" y="114" class="small muted middle">Sat</text>
-<text x="74.29" y="126" class="small muted middle">12</text>
-<path class="bar" style="--delay:120ms" d="M95 100v-5.81q0 -4 4 -4h10q4 0 4 4v5.81z"/>
-<text x="104" y="85.19" class="small middle">48</text>
-<text x="104" y="114" class="small muted middle">Sun</text>
-<text x="104" y="126" class="small muted middle">13</text>
-<path class="bar" style="--delay:160ms" d="M124.71 100v-3.57q0 -4 4 -4h10q4 0 4 4v3.57z"/>
-<text x="133.71" y="87.43" class="small middle">37</text>
-<text x="133.71" y="114" class="small muted middle">Mon</text>
-<text x="133.71" y="126" class="small muted middle">14</text>
-<path class="bar" style="--delay:200ms" d="M154.43 100v0q0 -2 2 -2h14q2 0 2 2v0z"/>
-<text x="163.43" y="93" class="small middle">7</text>
-<text x="163.43" y="114" class="small muted middle">Tue</text>
-<text x="163.43" y="126" class="small muted middle">15</text>
+<path class="bar" style="--delay:0ms" d="M5.86 100v0q0 -2 2 -2h14q2 0 2 2v0z"/>
+<text x="14.86" y="93" class="small middle">5</text>
+<text x="14.86" y="114" class="small muted middle">Fri</text>
+<text x="14.86" y="126" class="small muted middle">11</text>
+<path class="bar" style="--delay:40ms" d="M35.57 100v0q0 -3.705263157894737 3.705263157894737 -3.705263157894737h10.589473684210526q3.705263157894737 0 3.705263157894737 3.705263157894737v0z"/>
+<text x="44.57" y="91.29" class="small middle">22</text>
+<text x="44.57" y="114" class="small muted middle">Sat</text>
+<text x="44.57" y="126" class="small muted middle">12</text>
+<path class="bar" style="--delay:80ms" d="M65.29 100v-4.08q0 -4 4 -4h10q4 0 4 4v4.08z"/>
+<text x="74.29" y="86.92" class="small middle">48</text>
+<text x="74.29" y="114" class="small muted middle">Sun</text>
+<text x="74.29" y="126" class="small muted middle">13</text>
+<path class="bar" style="--delay:120ms" d="M95 100v-2.23q0 -4 4 -4h10q4 0 4 4v2.23z"/>
+<text x="104" y="88.77" class="small middle">37</text>
+<text x="104" y="114" class="small muted middle">Mon</text>
+<text x="104" y="126" class="small muted middle">14</text>
+<path class="bar" style="--delay:160ms" d="M124.71 100v0q0 -2 2 -2h14q2 0 2 2v0z"/>
+<text x="133.71" y="93" class="small middle">7</text>
+<text x="133.71" y="114" class="small muted middle">Tue</text>
+<text x="133.71" y="126" class="small muted middle">15</text>
 
-<text x="193.14" y="95" class="small middle muted">0</text>
-<text x="193.14" y="114" class="small muted middle">Wed</text>
-<text x="193.14" y="126" class="small muted middle">16</text>
-<path class="bar" style="--delay:280ms" d="M213.86 100v0q0 -2 2 -2h14q2 0 2 2v0z"/>
-<text x="222.86" y="93" class="small middle">3</text>
-<text x="222.86" y="114" class="small muted middle">Thu</text>
-<text x="222.86" y="126" class="small muted middle">17</text>
-<path class="bar" style="--delay:320ms" d="M243.57 100v-60q0 -4 4 -4h10q4 0 4 4v60z"/>
-<text x="252.57" y="31" class="small middle">313</text>
-<text x="252.57" y="114" class="small muted middle">Fri</text>
-<text x="252.57" y="126" class="small muted middle">18</text>
-<path class="bar" style="--delay:360ms" d="M273.29 100v-1.73q0 -4 4 -4h10q4 0 4 4v1.73z"/>
-<text x="282.29" y="89.27" class="small middle">28</text>
-<text x="282.29" y="114" class="small muted middle">Sat</text>
-<text x="282.29" y="126" class="small muted middle">19</text>
-<path class="bar" style="--delay:400ms" d="M303 100v-28.51q0 -4 4 -4h10q4 0 4 4v28.51z"/>
-<text x="312" y="62.49" class="small middle">159</text>
-<text x="312" y="114" class="small muted middle">Sun</text>
-<text x="312" y="126" class="small muted middle">20</text>
-<path class="bar" style="--delay:440ms" d="M332.71 100v0q0 -3.8849840255591053 3.8849840255591053 -3.8849840255591053h10.23003194888179q3.8849840255591053 0 3.8849840255591053 3.8849840255591053v0z"/>
-<text x="341.71" y="91.12" class="small middle">19</text>
-<text x="341.71" y="114" class="small muted middle">Mon</text>
-<text x="341.71" y="126" class="small muted middle">21</text>
-<path class="bar" style="--delay:480ms" d="M362.43 100v-22.17q0 -4 4 -4h10q4 0 4 4v22.17z"/>
-<text x="371.43" y="68.83" class="small middle">128</text>
-<text x="371.43" y="114" class="small muted middle">Tue</text>
-<text x="371.43" y="126" class="small muted middle">22</text>
-<path class="bar" style="--delay:520ms" d="M392.14 100v-26.67q0 -4 4 -4h10q4 0 4 4v26.67z"/>
-<text x="401.14" y="64.33" class="small middle">150</text>
-<text x="401.14" y="114" class="small muted middle">Wed</text>
-<text x="401.14" y="126" class="small muted middle">23</text>
+<text x="163.43" y="95" class="small middle muted">0</text>
+<text x="163.43" y="114" class="small muted middle">Wed</text>
+<text x="163.43" y="126" class="small muted middle">16</text>
+<path class="bar" style="--delay:240ms" d="M184.14 100v0q0 -2 2 -2h14q2 0 2 2v0z"/>
+<text x="193.14" y="93" class="small middle">3</text>
+<text x="193.14" y="114" class="small muted middle">Thu</text>
+<text x="193.14" y="126" class="small muted middle">17</text>
+<path class="bar" style="--delay:280ms" d="M213.86 100v-48.72q0 -4 4 -4h10q4 0 4 4v48.72z"/>
+<text x="222.86" y="42.28" class="small middle">313</text>
+<text x="222.86" y="114" class="small muted middle">Fri</text>
+<text x="222.86" y="126" class="small muted middle">18</text>
+<path class="bar" style="--delay:320ms" d="M243.57 100v-0.72q0 -4 4 -4h10q4 0 4 4v0.72z"/>
+<text x="252.57" y="90.28" class="small middle">28</text>
+<text x="252.57" y="114" class="small muted middle">Sat</text>
+<text x="252.57" y="126" class="small muted middle">19</text>
+<path class="bar" style="--delay:360ms" d="M273.29 100v-22.78q0 -4 4 -4h10q4 0 4 4v22.78z"/>
+<text x="282.29" y="68.22" class="small middle">159</text>
+<text x="282.29" y="114" class="small muted middle">Sun</text>
+<text x="282.29" y="126" class="small muted middle">20</text>
+<path class="bar" style="--delay:400ms" d="M303 100v0q0 -3.2 3.2 -3.2h11.6q3.2 0 3.2 3.2v0z"/>
+<text x="312" y="91.8" class="small middle">19</text>
+<text x="312" y="114" class="small muted middle">Mon</text>
+<text x="312" y="126" class="small muted middle">21</text>
+<path class="bar" style="--delay:440ms" d="M332.71 100v-26.82q0 -4 4 -4h10q4 0 4 4v26.82z"/>
+<text x="341.71" y="64.18" class="small middle">183</text>
+<text x="341.71" y="114" class="small muted middle">Tue</text>
+<text x="341.71" y="126" class="small muted middle">22</text>
+<path class="bar" style="--delay:480ms" d="M362.43 100v-60q0 -4 4 -4h10q4 0 4 4v60z"/>
+<text x="371.43" y="31" class="small middle">380</text>
+<text x="371.43" y="114" class="small muted middle">Wed</text>
+<text x="371.43" y="126" class="small muted middle">23</text>
+<path class="bar" style="--delay:520ms" d="M392.14 100v-5.94q0 -4 4 -4h10q4 0 4 4v5.94z"/>
+<text x="401.14" y="85.06" class="small middle">59</text>
+<text x="401.14" y="114" class="small muted middle">Thu</text>
+<text x="401.14" y="126" class="small muted middle">24</text>
 </g>
 </g></g>
 <g transform="translate(16 684)"><g class="section" style="--start:550ms">
@@ -286,28 +285,28 @@
 <path d="M212 0V100" stroke="var(--border)"/>
 <path d="M228 85.5H416" stroke="var(--border)"/>
 <path class="icon" transform="translate(0 27) scale(0.75)" d="M3.217 6.962A3.75 3.75 0 0 1 0 3.25v-.5C0 1.784.784 1 1.75 1h1.356c.228-.585.796-1 1.462-1h6.864c.647 0 1.227.397 1.462 1h1.356c.966 0 1.75.784 1.75 1.75v.5a3.75 3.75 0 0 1-3.217 3.712 5.014 5.014 0 0 1-2.771 3.117l.144 1.446c.005.05.03.12.114.204.086.087.217.17.373.227.283.103.618.274.89.568.285.31.467.723.467 1.226v.75h1.25a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5H4v-.75c0-.503.182-.916.468-1.226.27-.294.606-.465.889-.568.139-.048.266-.126.373-.227.084-.085.109-.153.114-.204l.144-1.446a5.015 5.015 0 0 1-2.77-3.117ZM4.5 1.568V5.5a3.5 3.5 0 1 0 7 0V1.568a.068.068 0 0 0-.068-.068H4.568a.068.068 0 0 0-.068.068Zm2.957 8.902-.12 1.204c-.093.925-.858 1.47-1.467 1.691a.766.766 0 0 0-.3.176c-.037.04-.07.093-.07.21v.75h5v-.75c0-.117-.033-.17-.07-.21a.766.766 0 0 0-.3-.176c-.609-.221-1.374-.766-1.466-1.69l-.12-1.204a5.064 5.064 0 0 1-1.087 0ZM13 2.5v2.872a2.25 2.25 0 0 0 1.5-2.122v-.5a.25.25 0 0 0-.25-.25H13Zm-10 0H1.75a.25.25 0 0 0-.25.25v.5c0 .98.626 1.813 1.5 2.122Z"/>
-<text x="18" y="37" class="label muted">Best day, Dec 18</text>
-<text x="196" y="37" class="strong end">313</text>
+<text x="18" y="37" class="label muted">Best day, Dec 23</text>
+<text x="196" y="37" class="strong end">380</text>
 <path class="icon" transform="translate(0 47) scale(0.75)" d="M1.5 1.75V13.5h13.75a.75.75 0 0 1 0 1.5H.75a.75.75 0 0 1-.75-.75V1.75a.75.75 0 0 1 1.5 0Zm14.28 2.53-5.25 5.25a.75.75 0 0 1-1.06 0L7 7.06 4.28 9.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.25-3.25a.75.75 0 0 1 1.06 0L10 7.94l4.72-4.72a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"/>
 <text x="18" y="57" class="label muted">Best month, Nov 2026</text>
 <text x="196" y="57" class="strong end">1.6K</text>
 <path class="icon" transform="translate(0 67) scale(0.75)" d="M4.75 0a.75.75 0 0 1 .75.75V2h5V.75a.75.75 0 0 1 1.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 13.25 16H2.75A1.75 1.75 0 0 1 1 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 0 1 4.75 0ZM2.5 7.5v6.75c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25V7.5Zm10.75-4H2.75a.25.25 0 0 0-.25.25V6h11V3.75a.25.25 0 0 0-.25-.25Z"/>
 <text x="18" y="77" class="label muted">Active days</text>
-<text x="196" y="77" class="strong end">124 of 366</text>
+<text x="196" y="77" class="strong end">125 of 366</text>
 <path class="icon" transform="translate(0 87) scale(0.75)" d="M6 2c.306 0 .582.187.696.471L10 10.731l1.304-3.26A.751.751 0 0 1 12 7h3.25a.75.75 0 0 1 0 1.5h-2.742l-1.812 4.528a.751.751 0 0 1-1.392 0L6 4.77 4.696 8.03A.75.75 0 0 1 4 8.5H.75a.75.75 0 0 1 0-1.5h2.742l1.812-4.529A.751.751 0 0 1 6 2Z"/>
 <text x="18" y="97" class="label muted">Per active day</text>
-<text x="196" y="97" class="strong end">26.7</text>
+<text x="196" y="97" class="strong end">29.2</text>
 <path class="bar" style="--delay:0ms" d="M234.43 85v-16.13q0 -4 4 -4h6q4 0 4 4v16.13z"/>
 <text x="241.43" y="59.87" class="small middle">361</text>
 <text x="241.43" y="99" class="small muted middle">Mon</text>
-<path class="bar" style="--delay:60ms" d="M261.29 85v-22.99q0 -4 4 -4h6q4 0 4 4v22.99z"/>
-<text x="268.29" y="53.01" class="small middle">484</text>
+<path class="bar" style="--delay:60ms" d="M261.29 85v-26.05q0 -4 4 -4h6q4 0 4 4v26.05z"/>
+<text x="268.29" y="49.95" class="small middle">539</text>
 <text x="268.29" y="99" class="small muted middle">Tue</text>
-<path class="bar" style="--delay:120ms" d="M288.14 85v-21.43q0 -4 4 -4h6q4 0 4 4v21.43z"/>
-<text x="295.14" y="54.57" class="small middle">456</text>
+<path class="bar" style="--delay:120ms" d="M288.14 85v-34.25q0 -4 4 -4h6q4 0 4 4v34.25z"/>
+<text x="295.14" y="41.75" class="small middle">686</text>
 <text x="295.14" y="99" class="small muted middle">Wed</text>
-<path class="bar" style="--delay:180ms" d="M315 85v-8.94q0 -4 4 -4h6q4 0 4 4v8.94z"/>
-<text x="322" y="67.06" class="small middle">232</text>
+<path class="bar" style="--delay:180ms" d="M315 85v-12.23q0 -4 4 -4h6q4 0 4 4v12.23z"/>
+<text x="322" y="63.77" class="small middle">291</text>
 <text x="322" y="99" class="small muted middle">Thu</text>
 <path class="bar" style="--delay:240ms" d="M341.86 85v-23.38q0 -4 4 -4h6q4 0 4 4v23.38z"/>
 <text x="348.86" y="52.62" class="small middle">491</text>
@@ -326,38 +325,38 @@
 <text x="0" y="11" class="heading">Languages</text>
 <text x="416" y="11" class="small muted end">Without ShaderLab, HLSL and HTML</text>
 <clipPath id="languages"><rect y="24" width="416" height="10" rx="5"/></clipPath>
-<g clip-path="url(#languages)"><g class="share"><rect x="0" y="24" width="158.58" height="10" fill="var(--lang-0)"/><rect x="160.58" y="24" width="101.72" height="10" fill="var(--lang-1)"/><rect x="264.3" y="24" width="53.66" height="10" fill="var(--lang-2)"/><rect x="319.96" y="24" width="30.6" height="10" fill="var(--lang-3)"/><rect x="352.56" y="24" width="20.65" height="10" fill="var(--lang-4)"/><rect x="375.21" y="24" width="10.81" height="10" fill="var(--lang-5)"/><rect x="388.02" y="24" width="10.49" height="10" fill="var(--lang-6)"/><rect x="400.51" y="24" width="15.49" height="10" fill="var(--lang-other)"/></g><rect class="shine" y="24" width="90" height="10" fill="url(#shine)"/></g>
+<g clip-path="url(#languages)"><g class="share"><rect x="0" y="24" width="154.62" height="10" fill="var(--lang-0)"/><rect x="156.62" y="24" width="98.08" height="10" fill="var(--lang-1)"/><rect x="256.69" y="24" width="51.35" height="10" fill="var(--lang-2)"/><rect x="310.04" y="24" width="31.58" height="10" fill="var(--lang-3)"/><rect x="343.62" y="24" width="30.36" height="10" fill="var(--lang-4)"/><rect x="375.98" y="24" width="10.34" height="10" fill="var(--lang-5)"/><rect x="388.32" y="24" width="10.04" height="10" fill="var(--lang-6)"/><rect x="400.36" y="24" width="15.64" height="10" fill="var(--lang-other)"/></g><rect class="shine" y="24" width="90" height="10" fill="url(#shine)"/></g>
 <circle cx="4" cy="53" r="4" fill="var(--lang-0)"/>
 <text x="15" y="57" class="label">TypeScript</text>
-<text x="150" y="57" class="small muted end">9.4 MB</text>
-<text x="194" y="57" class="strong end">39.4%</text>
+<text x="150" y="57" class="small muted end">9.5 MB</text>
+<text x="194" y="57" class="strong end">38.5%</text>
 <circle cx="4" cy="72" r="4" fill="var(--lang-1)"/>
 <text x="15" y="76" class="label">Rust</text>
 <text x="150" y="76" class="small muted end">6.0 MB</text>
-<text x="194" y="76" class="strong end">25.3%</text>
+<text x="194" y="76" class="strong end">24.4%</text>
 <circle cx="4" cy="91" r="4" fill="var(--lang-2)"/>
 <text x="15" y="95" class="label">C#</text>
 <text x="150" y="95" class="small muted end">3.2 MB</text>
-<text x="194" y="95" class="strong end">13.3%</text>
+<text x="194" y="95" class="strong end">12.8%</text>
 <circle cx="4" cy="110" r="4" fill="var(--lang-3)"/>
-<text x="15" y="114" class="label">Python</text>
-<text x="150" y="114" class="small muted end">1.8 MB</text>
-<text x="194" y="114" class="strong end">7.6%</text>
+<text x="15" y="114" class="label">GDScript</text>
+<text x="150" y="114" class="small muted end">1.9 MB</text>
+<text x="194" y="114" class="strong end">7.9%</text>
 <circle cx="226" cy="53" r="4" fill="var(--lang-4)"/>
-<text x="237" y="57" class="label">GDScript</text>
-<text x="372" y="57" class="small muted end">1.2 MB</text>
-<text x="416" y="57" class="strong end">5.1%</text>
+<text x="237" y="57" class="label">Python</text>
+<text x="372" y="57" class="small muted end">1.9 MB</text>
+<text x="416" y="57" class="strong end">7.6%</text>
 <circle cx="226" cy="72" r="4" fill="var(--lang-5)"/>
 <text x="237" y="76" class="label">Assembly</text>
 <text x="372" y="76" class="small muted end">653 kB</text>
-<text x="416" y="76" class="strong end">2.7%</text>
+<text x="416" y="76" class="strong end">2.6%</text>
 <circle cx="226" cy="91" r="4" fill="var(--lang-6)"/>
 <text x="237" y="95" class="label">PLpgSQL</text>
 <text x="372" y="95" class="small muted end">634 kB</text>
-<text x="416" y="95" class="strong end">2.6%</text>
+<text x="416" y="95" class="strong end">2.5%</text>
 <circle cx="226" cy="110" r="4" fill="var(--lang-other)"/>
 <text x="237" y="114" class="label">15 more</text>
-<text x="372" y="114" class="small muted end">936 kB</text>
+<text x="372" y="114" class="small muted end">987 kB</text>
 <text x="416" y="114" class="strong end">3.9%</text>
 </g>
 </g></g>
@@ -432,7 +431,7 @@
 <text x="269.33" y="77" class="strong end">22</text>
 <path class="icon" transform="translate(146.67 87) scale(0.75)" d="M1 3.5c0-.626.292-1.165.7-1.59.406-.422.956-.767 1.579-1.041C4.525.32 6.195 0 8 0c1.805 0 3.475.32 4.722.869.622.274 1.172.62 1.578 1.04.408.426.7.965.7 1.591v9c0 .626-.292 1.165-.7 1.59-.406.422-.956.767-1.579 1.041C11.476 15.68 9.806 16 8 16c-1.805 0-3.475-.32-4.721-.869-.623-.274-1.173-.62-1.579-1.04-.408-.426-.7-.965-.7-1.591Zm1.5 0c0 .133.058.318.282.551.227.237.591.483 1.101.707C4.898 5.205 6.353 5.5 8 5.5c1.646 0 3.101-.295 4.118-.742.508-.224.873-.471 1.1-.708.224-.232.282-.417.282-.55 0-.133-.058-.318-.282-.551-.227-.237-.591-.483-1.101-.707C11.102 1.795 9.647 1.5 8 1.5c-1.646 0-3.101.295-4.118.742-.508.224-.873.471-1.1.708-.224.232-.282.417-.282.55Zm0 4.5c0 .133.058.318.282.551.227.237.591.483 1.101.707C4.898 9.705 6.353 10 8 10c1.646 0 3.101-.295 4.118-.742.508-.224.873-.471 1.1-.708.224-.232.282-.417.282-.55V5.724c-.241.15-.503.286-.778.407C11.475 6.68 9.805 7 8 7c-1.805 0-3.475-.32-4.721-.869a6.15 6.15 0 0 1-.779-.407Zm0 2.225V12.5c0 .133.058.318.282.55.227.237.592.484 1.1.708 1.016.447 2.471.742 4.118.742 1.647 0 3.102-.295 4.117-.742.51-.224.874-.47 1.101-.707.224-.233.282-.418.282-.551v-2.275c-.241.15-.503.285-.778.406-1.247.549-2.917.869-4.722.869-1.805 0-3.475-.32-4.721-.869a6.327 6.327 0 0 1-.779-.406Z"/>
 <text x="164.67" y="97" class="label muted">Size</text>
-<text x="269.33" y="97" class="strong end">633 MB</text>
+<text x="269.33" y="97" class="strong end">670 MB</text>
 <path class="icon" transform="translate(293.33 27) scale(0.75)" d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z"/>
 <text x="311.33" y="37" class="label muted">Followers</text>
 <text x="416" y="37" class="strong end">16</text>
@@ -447,5 +446,5 @@
 <text x="416" y="97" class="strong end">641</text>
 </g>
 </g></g>
-<text x="240" y="1343" class="small muted middle">Updated Dec 23, 2026</text>
+<text x="240" y="1343" class="small muted middle">Updated Dec 24, 2026</text>
 </svg>
