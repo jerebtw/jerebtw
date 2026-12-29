@@ -85,7 +85,7 @@
 <circle class="ring" cx="32" cy="32" r="30.5" fill="none" stroke="url(#ring)" stroke-width="2"/>
 <text x="76" y="30" class="name">Jeremia</text>
 <text x="76" y="49" class="label muted">@jerebtw · 7 years on GitHub</text>
-<text x="444" y="32" class="hero end">4,636</text>
+<text x="444" y="32" class="hero end">4,765</text>
 <text x="444" y="49" class="label muted end">contributions in 12 months</text>
 </g></g>
 <g transform="translate(16 92)"><g class="section" style="--start:110ms">
@@ -93,7 +93,7 @@
 <g transform="translate(16 16)">
 <text x="0" y="11" class="heading">Activity</text>
 <text x="416" y="11" class="small muted end">All time</text>
-<text x="0" y="45" class="value">5.8K</text>
+<text x="0" y="45" class="value">5.9K</text>
 <path class="icon" transform="translate(0 54) scale(0.75)" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/>
 <text x="17" y="64" class="label muted">Commits</text>
 <text x="104" y="45" class="value">136</text>
@@ -179,7 +179,7 @@
 <g class="week" style="--delay:686ms"><rect class="glow" style="--delay:1700ms" x="388.05" y="38" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-06: 87 contributions</title></rect><rect x="388.05" y="45.39" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-12-07: 23 contributions</title></rect><rect x="388.05" y="52.78" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-12-08: 31 contributions</title></rect><rect x="388.05" y="60.17" width="5.79" height="5.79" rx="1.5" fill="var(--level-2)"><title>2026-12-09: 2 contributions</title></rect><rect x="388.05" y="67.55" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-12-10: 22 contributions</title></rect><rect x="388.05" y="74.94" width="5.79" height="5.79" rx="1.5" fill="var(--level-2)"><title>2026-12-11: 5 contributions</title></rect><rect x="388.05" y="82.33" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-12-12: 22 contributions</title></rect></g>
 <g class="week" style="--delay:700ms"><rect class="glow" style="--delay:2600ms" x="395.43" y="38" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-13: 48 contributions</title></rect><rect x="395.43" y="45.39" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-12-14: 37 contributions</title></rect><rect x="395.43" y="52.78" width="5.79" height="5.79" rx="1.5" fill="var(--level-2)"><title>2026-12-15: 7 contributions</title></rect><rect x="395.43" y="60.17" width="5.79" height="5.79" rx="1.5" fill="var(--level-0)"><title>2026-12-16: 0 contributions</title></rect><rect x="395.43" y="67.55" width="5.79" height="5.79" rx="1.5" fill="var(--level-2)"><title>2026-12-17: 3 contributions</title></rect><rect class="glow" style="--delay:4600ms" x="395.43" y="74.94" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-18: 313 contributions</title></rect><rect x="395.43" y="82.33" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-12-19: 28 contributions</title></rect></g>
 <g class="week" style="--delay:714ms"><rect class="glow" style="--delay:3500ms" x="402.82" y="38" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-20: 159 contributions</title></rect><rect x="402.82" y="45.39" width="5.79" height="5.79" rx="1.5" fill="var(--level-3)"><title>2026-12-21: 19 contributions</title></rect><rect class="glow" style="--delay:1900ms" x="402.82" y="52.78" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-22: 183 contributions</title></rect><rect class="glow" style="--delay:3100ms" x="402.82" y="60.17" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-23: 380 contributions</title></rect><rect class="glow" style="--delay:4300ms" x="402.82" y="67.55" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-24: 215 contributions</title></rect><rect class="glow" style="--delay:1500ms" x="402.82" y="74.94" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-25: 113 contributions</title></rect><rect class="glow" style="--delay:2700ms" x="402.82" y="82.33" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-26: 156 contributions</title></rect></g>
-<g class="week" style="--delay:728ms"><rect class="glow" style="--delay:4400ms" x="410.21" y="38" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-27: 287 contributions</title></rect><rect class="glow" style="--delay:1600ms" x="410.21" y="45.39" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-28: 206 contributions</title></rect><rect class="glow" style="--delay:2800ms" x="410.21" y="52.78" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-29: 69 contributions</title></rect></g>
+<g class="week" style="--delay:728ms"><rect class="glow" style="--delay:4400ms" x="410.21" y="38" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-27: 287 contributions</title></rect><rect class="glow" style="--delay:1600ms" x="410.21" y="45.39" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-28: 209 contributions</title></rect><rect class="glow" style="--delay:2800ms" x="410.21" y="52.78" width="5.79" height="5.79" rx="1.5" fill="var(--level-4)"><title>2026-12-29: 195 contributions</title></rect></g>
 <g class="flame"><path class="icon" transform="translate(0 96.72) scale(0.75)" d="M9.533.753V.752c.217 2.385 1.463 3.626 2.653 4.81C13.37 6.74 14.498 7.863 14.498 10c0 3.5-3 6-6.5 6S1.5 13.512 1.5 10c0-1.298.536-2.56 1.425-3.286.376-.308.862 0 1.035.454C4.46 8.487 5.581 8.419 6 8c.282-.282.341-.811-.003-1.5C4.34 3.187 7.035.75 8.77.146c.39-.137.726.194.763.607ZM7.998 14.5c2.832 0 5-1.98 5-4.5 0-1.463-.68-2.19-1.879-3.383l-.036-.037c-1.013-1.008-2.3-2.29-2.834-4.434-.322.256-.63.579-.864.953-.432.696-.621 1.58-.046 2.73.473.947.67 2.284-.278 3.232-.61.61-1.545.84-2.403.633a2.79 2.79 0 0 1-1.436-.874A3.198 3.198 0 0 0 3 10c0 2.53 2.164 4.5 4.998 4.5Z"/></g>
 <text x="17" y="106.72" class="label muted">Current streak <tspan class="strong" fill="var(--text)">13 days</tspan></text>
 <path class="icon" transform="translate(150 96.72) scale(0.75)" d="M3.217 6.962A3.75 3.75 0 0 1 0 3.25v-.5C0 1.784.784 1 1.75 1h1.356c.228-.585.796-1 1.462-1h6.864c.647 0 1.227.397 1.462 1h1.356c.966 0 1.75.784 1.75 1.75v.5a3.75 3.75 0 0 1-3.217 3.712 5.014 5.014 0 0 1-2.771 3.117l.144 1.446c.005.05.03.12.114.204.086.087.217.17.373.227.283.103.618.274.89.568.285.31.467.723.467 1.226v.75h1.25a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5H4v-.75c0-.503.182-.916.468-1.226.27-.294.606-.465.889-.568.139-.048.266-.126.373-.227.084-.085.109-.153.114-.204l.144-1.446a5.015 5.015 0 0 1-2.77-3.117ZM4.5 1.568V5.5a3.5 3.5 0 1 0 7 0V1.568a.068.068 0 0 0-.068-.068H4.568a.068.068 0 0 0-.068.068Zm2.957 8.902-.12 1.204c-.093.925-.858 1.47-1.467 1.691a.766.766 0 0 0-.3.176c-.037.04-.07.093-.07.21v.75h5v-.75c0-.117-.033-.17-.07-.21a.766.766 0 0 0-.3-.176c-.609-.221-1.374-.766-1.466-1.69l-.12-1.204a5.064 5.064 0 0 1-1.087 0ZM13 2.5v2.872a2.25 2.25 0 0 0 1.5-2.122v-.5a.25.25 0 0 0-.25-.25H13Zm-10 0H1.75a.25.25 0 0 0-.25.25v.5c0 .98.626 1.813 1.5 2.122Z"/>
@@ -193,13 +193,13 @@
 <rect class="card" width="448" height="145" rx="10"/>
 <g transform="translate(16 16)">
 <text x="0" y="11" class="heading">Weekly trend</text>
-<text x="416" y="11" class="small muted end">89 contributions per week on average</text>
+<text x="416" y="11" class="small muted end">91 contributions per week on average</text>
 <path d="M0 96.5H416" stroke="var(--border)"/>
-<path class="area" d="M0 96L8.06 96L16.12 96L24.18 95.88L32.24 95.61L40.29 95.84L48.35 95.25L56.41 96L64.47 96L72.53 96L80.59 95.92L88.65 95.92L96.71 96L104.76 96L112.82 95.37L120.88 96L128.94 96L137 95.84L145.06 95.49L153.12 95.65L161.18 94.74L169.24 95.76L177.29 96L185.35 95.96L193.41 96L201.47 96L209.53 95.96L217.59 96L225.65 95.57L233.71 95.73L241.76 96L249.82 95.84L257.88 95.73L265.94 95.96L274 95.96L282.06 95.65L290.12 95.76L298.18 95.76L306.24 95.69L314.29 93.76L322.35 93.8L330.41 92.82L338.47 91.72L346.53 91.88L354.59 87.44L362.65 76.64L370.71 74.28L378.76 86.22L386.82 85.83L394.88 90.38L402.94 68.31L411 40V96H0Z" fill="url(#area-fill)"/>
-<path class="line" pathLength="1" d="M0 96L8.06 96L16.12 96L24.18 95.88L32.24 95.61L40.29 95.84L48.35 95.25L56.41 96L64.47 96L72.53 96L80.59 95.92L88.65 95.92L96.71 96L104.76 96L112.82 95.37L120.88 96L128.94 96L137 95.84L145.06 95.49L153.12 95.65L161.18 94.74L169.24 95.76L177.29 96L185.35 95.96L193.41 96L201.47 96L209.53 95.96L217.59 96L225.65 95.57L233.71 95.73L241.76 96L249.82 95.84L257.88 95.73L265.94 95.96L274 95.96L282.06 95.65L290.12 95.76L298.18 95.76L306.24 95.69L314.29 93.76L322.35 93.8L330.41 92.82L338.47 91.72L346.53 91.88L354.59 87.44L362.65 76.64L370.71 74.28L378.76 86.22L386.82 85.83L394.88 90.38L402.94 68.31L411 40" fill="none" stroke="var(--bar)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="area" d="M0 96L8.06 96L16.12 96L24.18 95.89L32.24 95.64L40.29 95.86L48.35 95.32L56.41 96L64.47 96L72.53 96L80.59 95.93L88.65 95.93L96.71 96L104.76 96L112.82 95.42L120.88 96L128.94 96L137 95.86L145.06 95.53L153.12 95.68L161.18 94.85L169.24 95.78L177.29 96L185.35 95.96L193.41 96L201.47 96L209.53 95.96L217.59 96L225.65 95.6L233.71 95.75L241.76 96L249.82 95.86L257.88 95.75L265.94 95.96L274 95.96L282.06 95.68L290.12 95.78L298.18 95.78L306.24 95.71L314.29 93.95L322.35 93.98L330.41 93.08L338.47 92.07L346.53 92.22L354.59 88.15L362.65 78.25L370.71 76.08L378.76 87.03L386.82 86.67L394.88 90.85L402.94 70.61L411 40V96H0Z" fill="url(#area-fill)"/>
+<path class="line" pathLength="1" d="M0 96L8.06 96L16.12 96L24.18 95.89L32.24 95.64L40.29 95.86L48.35 95.32L56.41 96L64.47 96L72.53 96L80.59 95.93L88.65 95.93L96.71 96L104.76 96L112.82 95.42L120.88 96L128.94 96L137 95.86L145.06 95.53L153.12 95.68L161.18 94.85L169.24 95.78L177.29 96L185.35 95.96L193.41 96L201.47 96L209.53 95.96L217.59 96L225.65 95.6L233.71 95.75L241.76 96L249.82 95.86L257.88 95.75L265.94 95.96L274 95.96L282.06 95.68L290.12 95.78L298.18 95.78L306.24 95.71L314.29 93.95L322.35 93.98L330.41 93.08L338.47 92.07L346.53 92.22L354.59 88.15L362.65 78.25L370.71 76.08L378.76 87.03L386.82 86.67L394.88 90.85L402.94 70.61L411 40" fill="none" stroke="var(--bar)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle class="halo" cx="411" cy="40" r="4" fill="var(--bar)"/>
 <circle cx="411" cy="40" r="4" fill="var(--bar)" stroke="var(--card)" stroke-width="2"/>
-<text x="411" y="33" class="strong end">Peak 1,426</text>
+<text x="411" y="33" class="strong end">Peak 1,555</text>
 <text x="32.24" y="111" class="small muted">Feb</text>
 <text x="64.47" y="111" class="small muted">Mar</text>
 <text x="104.76" y="111" class="small muted">Apr</text>
@@ -217,7 +217,7 @@
 <rect class="card" width="448" height="160" rx="10"/>
 <g transform="translate(16 16)">
 <text x="0" y="11" class="heading">Last 14 days</text>
-<text x="416" y="11" class="small muted end">2,131 contributions on 13 active days</text>
+<text x="416" y="11" class="small muted end">2,260 contributions on 13 active days</text>
 <path d="M0 100.5H416" stroke="var(--border)"/>
 
 <text x="14.86" y="95" class="small middle muted">0</text>
@@ -267,12 +267,12 @@
 <text x="341.71" y="46.66" class="small middle">287</text>
 <text x="341.71" y="114" class="small muted middle">Sun</text>
 <text x="341.71" y="126" class="small muted middle">27</text>
-<path class="bar" style="--delay:480ms" d="M362.43 100v-30.69q0 -4 4 -4h10q4 0 4 4v30.69z"/>
-<text x="371.43" y="60.31" class="small middle">206</text>
+<path class="bar" style="--delay:480ms" d="M362.43 100v-31.2q0 -4 4 -4h10q4 0 4 4v31.2z"/>
+<text x="371.43" y="59.8" class="small middle">209</text>
 <text x="371.43" y="114" class="small muted middle">Mon</text>
 <text x="371.43" y="126" class="small muted middle">28</text>
-<path class="bar" style="--delay:520ms" d="M392.14 100v-7.62q0 -4 4 -4h10q4 0 4 4v7.62z"/>
-<text x="401.14" y="83.38" class="small middle">69</text>
+<path class="bar" style="--delay:520ms" d="M392.14 100v-28.84q0 -4 4 -4h10q4 0 4 4v28.84z"/>
+<text x="401.14" y="62.16" class="small middle">195</text>
 <text x="401.14" y="114" class="small muted middle">Tue</text>
 <text x="401.14" y="126" class="small muted middle">29</text>
 </g>
@@ -289,18 +289,18 @@
 <text x="196" y="37" class="strong end">380</text>
 <path class="icon" transform="translate(0 47) scale(0.75)" d="M1.5 1.75V13.5h13.75a.75.75 0 0 1 0 1.5H.75a.75.75 0 0 1-.75-.75V1.75a.75.75 0 0 1 1.5 0Zm14.28 2.53-5.25 5.25a.75.75 0 0 1-1.06 0L7 7.06 4.28 9.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.25-3.25a.75.75 0 0 1 1.06 0L10 7.94l4.72-4.72a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"/>
 <text x="18" y="57" class="label muted">Best month, Dec 2026</text>
-<text x="196" y="57" class="strong end">2.5K</text>
+<text x="196" y="57" class="strong end">2.7K</text>
 <path class="icon" transform="translate(0 67) scale(0.75)" d="M4.75 0a.75.75 0 0 1 .75.75V2h5V.75a.75.75 0 0 1 1.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 13.25 16H2.75A1.75 1.75 0 0 1 1 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 0 1 4.75 0ZM2.5 7.5v6.75c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25V7.5Zm10.75-4H2.75a.25.25 0 0 0-.25.25V6h11V3.75a.25.25 0 0 0-.25-.25Z"/>
 <text x="18" y="77" class="label muted">Active days</text>
 <text x="196" y="77" class="strong end">129 of 366</text>
 <path class="icon" transform="translate(0 87) scale(0.75)" d="M6 2c.306 0 .582.187.696.471L10 10.731l1.304-3.26A.751.751 0 0 1 12 7h3.25a.75.75 0 0 1 0 1.5h-2.742l-1.812 4.528a.751.751 0 0 1-1.392 0L6 4.77 4.696 8.03A.75.75 0 0 1 4 8.5H.75a.75.75 0 0 1 0-1.5h2.742l1.812-4.529A.751.751 0 0 1 6 2Z"/>
 <text x="18" y="97" class="label muted">Per active day</text>
-<text x="196" y="97" class="strong end">35.9</text>
-<path class="bar" style="--delay:0ms" d="M234.43 85v-19.46q0 -4 4 -4h6q4 0 4 4v19.46z"/>
-<text x="241.43" y="56.54" class="small middle">567</text>
+<text x="196" y="97" class="strong end">36.9</text>
+<path class="bar" style="--delay:0ms" d="M234.43 85v-19.58q0 -4 4 -4h6q4 0 4 4v19.58z"/>
+<text x="241.43" y="56.42" class="small middle">570</text>
 <text x="241.43" y="99" class="small muted middle">Mon</text>
-<path class="bar" style="--delay:60ms" d="M261.29 85v-21.15q0 -4 4 -4h6q4 0 4 4v21.15z"/>
-<text x="268.29" y="54.85" class="small middle">608</text>
+<path class="bar" style="--delay:60ms" d="M261.29 85v-26.36q0 -4 4 -4h6q4 0 4 4v26.36z"/>
+<text x="268.29" y="49.64" class="small middle">734</text>
 <text x="268.29" y="99" class="small muted middle">Tue</text>
 <path class="bar" style="--delay:120ms" d="M288.14 85v-24.38q0 -4 4 -4h6q4 0 4 4v24.38z"/>
 <text x="295.14" y="51.62" class="small middle">686</text>
@@ -325,7 +325,7 @@
 <text x="0" y="11" class="heading">Languages</text>
 <text x="416" y="11" class="small muted end">Without ShaderLab, HLSL and HTML</text>
 <clipPath id="languages"><rect y="24" width="416" height="10" rx="5"/></clipPath>
-<g clip-path="url(#languages)"><g class="share"><rect x="0" y="24" width="144.81" height="10" fill="var(--lang-0)"/><rect x="146.81" y="24" width="85.3" height="10" fill="var(--lang-1)"/><rect x="234.11" y="24" width="57.77" height="10" fill="var(--lang-2)"/><rect x="293.88" y="24" width="47" height="10" fill="var(--lang-3)"/><rect x="342.89" y="24" width="31.6" height="10" fill="var(--lang-4)"/><rect x="376.49" y="24" width="9.48" height="10" fill="var(--lang-5)"/><rect x="387.97" y="24" width="9.2" height="10" fill="var(--lang-6)"/><rect x="399.17" y="24" width="16.83" height="10" fill="var(--lang-other)"/></g><rect class="shine" y="24" width="90" height="10" fill="url(#shine)"/></g>
+<g clip-path="url(#languages)"><g class="share"><rect x="0" y="24" width="144.86" height="10" fill="var(--lang-0)"/><rect x="146.86" y="24" width="85.23" height="10" fill="var(--lang-1)"/><rect x="234.09" y="24" width="57.73" height="10" fill="var(--lang-2)"/><rect x="293.82" y="24" width="46.97" height="10" fill="var(--lang-3)"/><rect x="342.79" y="24" width="31.58" height="10" fill="var(--lang-4)"/><rect x="376.37" y="24" width="9.47" height="10" fill="var(--lang-5)"/><rect x="387.84" y="24" width="9.19" height="10" fill="var(--lang-6)"/><rect x="399.03" y="24" width="16.97" height="10" fill="var(--lang-other)"/></g><rect class="shine" y="24" width="90" height="10" fill="url(#shine)"/></g>
 <circle cx="4" cy="53" r="4" fill="var(--lang-0)"/>
 <text x="15" y="57" class="label">TypeScript</text>
 <text x="150" y="57" class="small muted end">9.8 MB</text>
@@ -431,7 +431,7 @@
 <text x="269.33" y="77" class="strong end">22</text>
 <path class="icon" transform="translate(146.67 87) scale(0.75)" d="M1 3.5c0-.626.292-1.165.7-1.59.406-.422.956-.767 1.579-1.041C4.525.32 6.195 0 8 0c1.805 0 3.475.32 4.722.869.622.274 1.172.62 1.578 1.04.408.426.7.965.7 1.591v9c0 .626-.292 1.165-.7 1.59-.406.422-.956.767-1.579 1.041C11.476 15.68 9.806 16 8 16c-1.805 0-3.475-.32-4.721-.869-.623-.274-1.173-.62-1.579-1.04-.408-.426-.7-.965-.7-1.591Zm1.5 0c0 .133.058.318.282.551.227.237.591.483 1.101.707C4.898 5.205 6.353 5.5 8 5.5c1.646 0 3.101-.295 4.118-.742.508-.224.873-.471 1.1-.708.224-.232.282-.417.282-.55 0-.133-.058-.318-.282-.551-.227-.237-.591-.483-1.101-.707C11.102 1.795 9.647 1.5 8 1.5c-1.646 0-3.101.295-4.118.742-.508.224-.873.471-1.1.708-.224.232-.282.417-.282.55Zm0 4.5c0 .133.058.318.282.551.227.237.591.483 1.101.707C4.898 9.705 6.353 10 8 10c1.646 0 3.101-.295 4.118-.742.508-.224.873-.471 1.1-.708.224-.232.282-.417.282-.55V5.724c-.241.15-.503.286-.778.407C11.475 6.68 9.805 7 8 7c-1.805 0-3.475-.32-4.721-.869a6.15 6.15 0 0 1-.779-.407Zm0 2.225V12.5c0 .133.058.318.282.55.227.237.592.484 1.1.708 1.016.447 2.471.742 4.118.742 1.647 0 3.102-.295 4.117-.742.51-.224.874-.47 1.101-.707.224-.233.282-.418.282-.551v-2.275c-.241.15-.503.285-.778.406-1.247.549-2.917.869-4.722.869-1.805 0-3.475-.32-4.721-.869a6.327 6.327 0 0 1-.779-.406Z"/>
 <text x="164.67" y="97" class="label muted">Size</text>
-<text x="269.33" y="97" class="strong end">689 MB</text>
+<text x="269.33" y="97" class="strong end">697 MB</text>
 <path class="icon" transform="translate(293.33 27) scale(0.75)" d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z"/>
 <text x="311.33" y="37" class="label muted">Followers</text>
 <text x="416" y="37" class="strong end">16</text>
